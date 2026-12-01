@@ -183,10 +183,6 @@ section {
 }
 
 @media (max-width: 768px) {
-  .site-header nav ul {
-    display: none; 
-  }
-
   .section-history, 
   .section-banner {
     grid-template-columns: 1fr;
@@ -200,6 +196,13 @@ section {
   .hero-header {
     padding: 0 2rem;
   }
+
+  footer {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 18px 16px;
+  }
 }
 footer {
     display: flex;
@@ -208,7 +211,8 @@ footer {
     padding: 15px 30px;
     background-color: #000000;
     border-top: 1px solid #1a1a1a;
-    width: 1200px;
+    max-width: 1200px;
+    width: 100%;
     margin: 0 auto;
 }
 

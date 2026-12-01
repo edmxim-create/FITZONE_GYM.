@@ -16,12 +16,12 @@
   <header>
     <div>
       <img src="images/logo.svg" alt="logo">
-      <h6>FRIT</h6>
+      <h6>FIT</h6>
       <h5>ZONE</h5>
     </div>
     <nav>
       <ul>
-        <li><a href="indexx.html">INICIO</a></li>
+        <li><a href="index.html">INICIO</a></li>
         <li><a href="nosotros.html">NOSOTROS</a></li>
         <li><a href="entrenadores.html" class="active">SERVICIOS</a></li>
         <li><a href="planes.html">PLANES</a></li>
@@ -54,7 +54,7 @@
           <h2>Alex</h2>
           <h3 class="specialty">POWERLIFTING ESP.</h3>
           <p>Con más de 6 años de experiencia en entrenamiento de fuerza e hipertrofia. Diseña programas personalizados enfocados en optimizar tus levantamientos principales y ganar fuerza de forma segura.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="alex" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -68,7 +68,7 @@
           <h2>Maria</h2>
           <h3 class="specialty">COACH DE ENTRENAMIENTO FUNCIONAL</h3>
           <p>Experta en acondicionamiento físico, movilidad y circuitos HIIT. Sus clases están diseñadas para mejorar tu resistencia, quemar calorías y fortalecer tu cuerpo para el día a día.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="maria" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -82,7 +82,7 @@
           <h2>Ben</h2>
           <h3 class="specialty">ENTRENADOR DE BOXEO Y CARDIO</h3>
           <p>Excepcional enfocado en la técnica de boxeo, agilidad y quema calórica. Aprende fundamentos de combate mientras desarrollas resistencia aeróbica y velocidad.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="ben" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -96,7 +96,7 @@
           <h2>Chloe</h2>
           <h3 class="specialty">INSTRUCTORA DE YOGA Y FLEXIBILIDAD</h3>
           <p>Especialista en alineación postural, respiración y fortalecimiento del core. Ideal para mejorar la movilidad articular, prevenir lesiones y liberar el estrés diario.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="chloe" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -108,7 +108,7 @@
           <h2>Sofia</h2>
           <h3 class="specialty">COACH DE PILATES Y REHABILITACIÓN</h3>
           <p>Especializada en fortalecimiento de la zona media, corrección postural y recuperación funcional. Diseña rutinas de bajo impacto enfocadas en mejorar tu equilibrio, estabilidad y flexibilidad.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="sofia" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -120,7 +120,7 @@
           <h2>Diego</h2>
           <h3 class="specialty">ENTRENADOR DE CALISTENIA Y AGILIDAD</h3>
           <p>Apasionado del dominio corporal y el trabajo con peso propio. Te guiará desde los fundamentos básicos del control corporal hasta maniobras avanzadas, mejorando tu fuerza relativa y coordinación.</p>
-          <a href="perfilEntrenador.html" class="btn-perfil">Ver Perfil Completo</a>
+          <a href="#" data-trainer="diego" class="btn-perfil">Ver Perfil Completo</a>
         </div>
       </article>
 
@@ -131,7 +131,7 @@
   <footer>
     <div class="footer-logo">
       <img src="imagenes/logo.png" alt="logo">
-      <h6>FRIT</h6>
+      <h6>FIT</h6>
       <h5>ZONE</h5>
     </div>
 
@@ -143,10 +143,18 @@
           <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/>
         </svg>
       </a>
-      <span>@FritZone</span>
+      <span>@FitZone</span>
     </div>
   </footer>
 
+  <div id="modal-entrenador" class="modal-overlay" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-label="Perfil del entrenador">
+      <button type="button" id="cerrar-modal-entrenador" class="modal-cerrar" aria-label="Cerrar">&times;</button>
+      <div id="modal-entrenador-contenido"></div>
+    </div>
+  </div>
+
+  <script src="js/miJS.js"></script>
 </body>
 
 </html>

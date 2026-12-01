@@ -276,4 +276,11 @@ footer {
     .empezar-section {
         grid-template-columns: 1fr;
     }
+
+    footer {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+        padding: 18px 16px;
+    }
 }
